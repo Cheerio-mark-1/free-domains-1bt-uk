@@ -7,6 +7,6 @@ module.exports = {
     email: "fornaxsite@gmail.com"
   },
   record: {
-    CNAME: "comingsoon.devphoria.net"
+    CNAME: "https://codemozzer.github.io/fornaxbot-site"
   }
 };
